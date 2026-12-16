@@ -2,13 +2,13 @@
 name: "first wokflow"
 on: push
 jobs: 
-   first-jobs:
-        run on: ubuntu-latest
+   first-job:
+        run-on: ubuntu-latest
         steps: 
            - name: checkout
-             usage: aaction/checkout@v4
+             uses: aactions/checkout@v4
              with: 
-                 node-version: 24
+                 node-version: actions/setup-node@v4
                  cache: npm
 
            - name: install dependancy
